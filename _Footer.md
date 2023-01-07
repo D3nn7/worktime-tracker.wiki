@@ -1,0 +1,1 @@
+Worktime Tracker is a project mainly developed by [**Danny Schapeit**](https://github.com/d3nn7) and [**Jonas Bott**](https://github.com/Jonas22rr) as part of a school project. The project is licensed under {LICENSE COMES LATER}.
