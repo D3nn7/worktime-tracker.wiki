@@ -1,0 +1,1 @@
+The following steps are needed to successfully run a local version of **Worktime Tracker**.
